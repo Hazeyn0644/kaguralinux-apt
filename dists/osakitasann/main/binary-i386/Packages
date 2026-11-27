@@ -1,47 +1,47 @@
 Package: kagura-about
-Version: 1.0.2
+Version: 1.0.3
 Architecture: all
 Depends: python3, python3-gi, gir1.2-gtk-3.0, pciutils
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: optional
 Section: utils
-Filename: pool/main/k/kagura-about/kagura-about_1.0.2_all.deb
-Size: 4296
-SHA256: 46c276222ba006b9ec2db749183a2f1d7026db01cba57bcb8c835cf0b8875026
-SHA1: 6dbd7d1c1a82e27b8efb579aa8bdfc9e3bfd94b4
-MD5sum: dfdca43ad97d0dfade8d996d199fc2a5
+Filename: pool/main/k/kagura-about/kagura-about_1.0.3_all.deb
+Size: 4300
+SHA256: 37d0d2cc41768eb7a07ea5b8a403f8d5266a2f27a8d36c6866f0d1309ba7f333
+SHA1: 2a3b569a0614b2b264915c40ea7fddf1c0f7255b
+MD5sum: 02d0e726241ebfbae3ad2cd8f2027659
 Description: Windows 2000-style System Properties dialog for KaguraLinux
  Displays OS identity, CPU, memory, zram, hardware, and network details
  using GTK 3 with native Chicago95 theme integration.
 
 Package: kagura-welcome
-Version: 1.0.2
+Version: 1.0.3
 Architecture: all
 Depends: python3, python3-gi, gir1.2-gtk-3.0, kagura-about
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: optional
 Section: utils
-Filename: pool/main/k/kagura-welcome/kagura-welcome_1.0.2_all.deb
-Size: 6496
-SHA256: 71be2e5f3afae4509c04fb5db8d1357cbdcfa15063ebbd209e377227a56ab652
-SHA1: 40bd7b4ea1d32fc7f3abf5a82e5adb127903de5c
-MD5sum: 7b4e4c8237b91de7a6ffb4e96da8c35c
+Filename: pool/main/k/kagura-welcome/kagura-welcome_1.0.3_all.deb
+Size: 6500
+SHA256: a4e196b86b48b8e7b2b0b179b434af06c5e587a8e3d1bc076cd0386a8dc8e6be
+SHA1: ed0187e43fc9e6e0580a1af86d7a6f1de145bc39
+MD5sum: deba0e5acff2d3b68c5b3f4c4efef76f
 Description: Getting started and personalization wizard for KaguraLinux
  Pardus-style onboarding wizard in a 90s Windows aesthetic with system tour,
  desktop personalization shortcuts, Synaptic launcher, and support links.
 
 Package: kaguralinux-base
-Version: 1.0.2
+Version: 1.0.3
 Architecture: all
 Depends: kaguralinux-keyring, plymouth, plymouth-themes
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: required
 Section: admin
-Filename: pool/main/k/kaguralinux-base/kaguralinux-base_1.0.2_all.deb
-Size: 289116
-SHA256: 495b3b1c97f6d031952112e3d74ea08be1d0f8d9f40ca285722de2076a2a959f
-SHA1: 7014ada63e140f5ad2be18ee82d7343cd1a1c7ee
-MD5sum: 0fef539de8983eb493128cb5f9fc6b88
+Filename: pool/main/k/kaguralinux-base/kaguralinux-base_1.0.3_all.deb
+Size: 1549604
+SHA256: 7112900d2d2417f2d8508ba6c72be13ed668b600d0f212b97625fc66b423e09c
+SHA1: 0f9acd07cc88c94cc17f1e4b572da152efbc65bb
+MD5sum: 6cc2b7e619fd08abafb13067444d8c6d
 Description: KaguraLinux base identity, release metadata, and APT branding hooks
  Installs KaguraLinux OS identity templates, GRUB distributor settings,
  and DPkg::Post-Invoke hooks to preserve branding across base-files upgrades.
@@ -54,9 +54,9 @@ Priority: important
 Section: misc
 Filename: pool/main/k/kaguralinux-keyring/kaguralinux-keyring_1.0.0_all.deb
 Size: 1772
-SHA256: 30d1e90785342fafb219a333133c40b8138d958928d6cd5f938092ec69bf766f
-SHA1: 5ae6cc408e601bfa98cb6eaab3144fd139070506
-MD5sum: d4ace7c4c493d2766b9e0c59ab7554da
+SHA256: 62a7464200b0f1c48f3dca114acb6399c2bd8310fb835462fce21a4eb971166a
+SHA1: c2cab6b524839e171b09aa0cbfcce39cfb95f37f
+MD5sum: 6b568212b04c33bde52a59092234ffa5
 Description: Official APT repository keyring and source list for KaguraLinux
  Contains the GPG archive signing key and APT deb822 source configuration
  for the official KaguraLinux package repository.
