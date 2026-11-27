@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: KaguraLinux
+Label: KaguraLinux Official Repository
+Suite: stable
+Codename: osakitasann
+Version: 1.0
+Date: Fri, 27 Nov 2026 17:04:43 UTC
+Architectures: amd64 i386
+Components: main
+Description: Official APT repository for KaguraLinux by Hamza Baybars Boyraz (Hazeyn0644)
+MD5Sum:
+ 08dbd37e8a83a42812dc44b2a8992e20 2616 main/binary-amd64/Packages
+ fd02f55c21932ecbcf835b3a2a8cfee3 1193 main/binary-amd64/Packages.gz
+ d4e000f67365068f34c1397ebbe5600e 214 main/binary-amd64/Release
+ 08dbd37e8a83a42812dc44b2a8992e20 2616 main/binary-i386/Packages
+ fd02f55c21932ecbcf835b3a2a8cfee3 1193 main/binary-i386/Packages.gz
+ 98c25a7198b000da7fb23f29e3b35853 213 main/binary-i386/Release
+SHA1:
+ dceb7f6cad9b981750e7d15b5ac861e41133be38 2616 main/binary-amd64/Packages
+ 4fc68a40da7c5ec35be42737e4425bf04fa85868 1193 main/binary-amd64/Packages.gz
+ 84bd647e00f0283392f0710f851fefefdcb344dd 214 main/binary-amd64/Release
+ dceb7f6cad9b981750e7d15b5ac861e41133be38 2616 main/binary-i386/Packages
+ 4fc68a40da7c5ec35be42737e4425bf04fa85868 1193 main/binary-i386/Packages.gz
+ 908531ebef1d1ccf9e0521ddacbb1f917b5590cf 213 main/binary-i386/Release
+SHA256:
+ 2d851f9fbb9c59377527cb2f617534a56fd9d85db8d23b5b53a720053b3c2145 2616 main/binary-amd64/Packages
+ 26b8ae401144a2b7aaa2229d5e46778a4fb118a551350039daad4cbefb64cf5d 1193 main/binary-amd64/Packages.gz
+ 6bc70400aea34be4181f2c92f70d28f88c8aefec79b241e2fa713bd2eefbbb98 214 main/binary-amd64/Release
+ 2d851f9fbb9c59377527cb2f617534a56fd9d85db8d23b5b53a720053b3c2145 2616 main/binary-i386/Packages
+ 26b8ae401144a2b7aaa2229d5e46778a4fb118a551350039daad4cbefb64cf5d 1193 main/binary-i386/Packages.gz
+ 0b8732b2c303c84f958ebd86e83e233748d8a9f93e2b5b74cd51a4bd0c4af085 213 main/binary-i386/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSiPk7U2SoJp12XzpytAx6fgK0gAQUCawm4KwAKCRCtAx6fgK0g
+AUcFAQDWlTI7CW5/uuqzmY3JFo2yV3as4xjY44daGm4bozoZhgD9FXvxASEo3srG
+Kr1QEsc3gWfkgynaOnwhIb7YZBFYjAE=
+=rtKW
+-----END PGP SIGNATURE-----

@@ -1,0 +1,7 @@
+Archive: stable
+Version: 1.0
+Component: main
+Origin: KaguraLinux
+Label: KaguraLinux Official Repository
+Architecture: i386
+Description: Official APT repository for KaguraLinux by Hamza Baybars Boyraz (Hazeyn0644)

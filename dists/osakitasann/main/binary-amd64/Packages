@@ -1,0 +1,63 @@
+Package: kagura-about
+Version: 1.0.0
+Architecture: all
+Depends: python3, python3-gi, gir1.2-gtk-3.0, pciutils
+Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
+Priority: optional
+Section: utils
+Filename: pool/main/k/kagura-about/kagura-about_1.0.0_all.deb
+Size: 4148
+SHA256: 2c9ab6195228e2e31b7ecbcd4e2656abdb91fb0985651b507b53a643c3d07d6f
+SHA1: bf7607b9d45f8ef4914092f896e4d4d3e4797f90
+MD5sum: 25fcc5c2542c36ef876bd99df940b982
+Description: Windows 2000-style System Properties dialog for KaguraLinux
+ Displays OS identity, CPU, memory, zram, hardware, and network details
+ using GTK 3 with native Chicago95 theme integration.
+
+Package: kagura-welcome
+Version: 1.0.0
+Architecture: all
+Depends: python3, python3-gi, gir1.2-gtk-3.0, kagura-about
+Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
+Priority: optional
+Section: utils
+Filename: pool/main/k/kagura-welcome/kagura-welcome_1.0.0_all.deb
+Size: 4632
+SHA256: e44ff79cbe52bffca97a0f3ff74d83f330e6421299be5dd5831a7911e8059000
+SHA1: 94d6cd03707381084ea2bc2699ac87d708871a58
+MD5sum: a3e4eca56b04906fa6594b89ccceaaa6
+Description: Getting started and personalization wizard for KaguraLinux
+ Pardus-style onboarding wizard in a 90s Windows aesthetic with system tour,
+ desktop personalization shortcuts, Synaptic launcher, and support links.
+
+Package: kaguralinux-base
+Version: 1.0.0
+Architecture: all
+Depends: kaguralinux-keyring
+Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
+Priority: required
+Section: admin
+Filename: pool/main/k/kaguralinux-base/kaguralinux-base_1.0.0_all.deb
+Size: 1888
+SHA256: 2f038a5c8ecf02d32ef67f0708ebcc766c7fecfb331f1c3d5815140725d148a5
+SHA1: 7fa02e2fd3bc6634e4ef6e0983a57278622c6c8f
+MD5sum: b43a80b02f677c04052cc68c5d4b7d88
+Description: KaguraLinux base identity, release metadata, and APT branding hooks
+ Installs KaguraLinux OS identity templates, GRUB distributor settings,
+ and DPkg::Post-Invoke hooks to preserve branding across base-files upgrades.
+
+Package: kaguralinux-keyring
+Version: 1.0.0
+Architecture: all
+Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
+Priority: important
+Section: misc
+Filename: pool/main/k/kaguralinux-keyring/kaguralinux-keyring_1.0.0_all.deb
+Size: 1776
+SHA256: 2be3e6c923cfdf20d5d6fb0e5b9ac807a19d48e99ac61e3342eea069debd66f1
+SHA1: 4e3c63eeaa14afa4171b466c09b9f4d52a4a4ed7
+MD5sum: d503f637c41c4043c129f292356986b0
+Description: Official APT repository keyring and source list for KaguraLinux
+ Contains the GPG archive signing key and APT deb822 source configuration
+ for the official KaguraLinux package repository.
+
