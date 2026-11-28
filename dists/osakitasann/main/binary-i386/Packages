@@ -1,95 +1,95 @@
 Package: kagura-about
-Version: 1.1.3
+Version: 1.1.4
 Architecture: all
 Depends: python3, python3-gi, gir1.2-gtk-3.0, pciutils
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: optional
 Section: utils
-Filename: pool/main/k/kagura-about/kagura-about_1.1.3_all.deb
+Filename: pool/main/k/kagura-about/kagura-about_1.1.4_all.deb
 Size: 4304
-SHA256: 61ded8751a3d08253392f4671e890eb78ffad404c420068ff01167739cf260c8
-SHA1: 51571e3f783eb7ceb6114aad392986fb3be92480
-MD5sum: 164405bc84575e3afa89ff2d14897741
+SHA256: 88915a809de2a28ecd3c4f7db4c6500f096bf75a4d7ef50f0245ad0a9bd314bf
+SHA1: 8aad6c1cf44ee31cbd1da8a57376cc415da6ab48
+MD5sum: fbe47ae25c1fafea9c5a12fe870f1e55
 Description: Windows 2000-style System Properties dialog for KaguraLinux
  Displays OS identity, CPU, memory, zram, hardware, and network details
  using GTK 3 with native Chicago95 theme integration.
 
 Package: kagura-control
-Version: 1.1.3
+Version: 1.1.4
 Architecture: all
 Depends: python3, python3-gi, gir1.2-gtk-3.0, kagura-about, kagura-updater, kagura-sounds
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: optional
 Section: utils
-Filename: pool/main/k/kagura-control/kagura-control_1.1.3_all.deb
+Filename: pool/main/k/kagura-control/kagura-control_1.1.4_all.deb
 Size: 6916
-SHA256: eca375af77bbc31258e6bb90ddf2ad81eaa077e403e58696161bf5a6bcfb8ed2
-SHA1: 806cdfee5689134ff929ad2ce274193fa35d9905
-MD5sum: 0fff58d150b625a03bbac3de459c040b
+SHA256: efb2eb2d4b808e366c9f8752da53bdeb00c397803b5febec5052347c6793b048
+SHA1: 2f4c0e320c898b9a89b9c3a9fe8b7f90d4e38a4b
+MD5sum: 350ba043e124ebb6f2fbe5969b212ebf
 Description: Windows 95/98-style Control Panel for KaguraLinux
  Centralizes KaguraLinux wallpapers, system sounds, keyboard layout,
  zram/compositor performance toggles, and essential system settings.
 
 Package: kagura-sounds
-Version: 1.1.3
+Version: 1.1.4
 Architecture: all
 Depends: alsa-utils | pulseaudio-utils | pipewire-bin
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: optional
 Section: sound
-Filename: pool/main/k/kagura-sounds/kagura-sounds_1.1.3_all.deb
+Filename: pool/main/k/kagura-sounds/kagura-sounds_1.1.4_all.deb
 Size: 284300
-SHA256: b54686dc96296182165e912f06ee4634d217fc7a9d238b7288e743f21dd3d24c
-SHA1: a31a5a351b9963dde640b2d5503965a378410352
-MD5sum: 4b12814c9977ff8b07490e6f397a8262
+SHA256: 3fd73f78931ddd1f83ad8201e2707bfd3736663286465555d9cbb2e5c38fbef3
+SHA1: b396248dc8ced002b9880d500a1e97ba66e790e6
+MD5sum: e1ff904e65d552fb62fc45e557263a6b
 Description: Royalty-free 90s retro system sound pack for KaguraLinux
  Provides nostalgic synth startup, shutdown, notification, and alert sounds
  with a lightweight toggleable playback helper.
 
 Package: kagura-updater
-Version: 1.1.3
+Version: 1.1.4
 Architecture: all
 Depends: python3, python3-gi, gir1.2-gtk-3.0, pkexec, libnotify-bin
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: optional
 Section: admin
-Filename: pool/main/k/kagura-updater/kagura-updater_1.1.3_all.deb
+Filename: pool/main/k/kagura-updater/kagura-updater_1.1.4_all.deb
 Size: 5828
-SHA256: 39d104a47e6736cc917f2a3cbc0ecad4ebd0de56a67aa75429b45a1bf93bfcfd
-SHA1: 15d0058c5a15546edf6bdf5d6227953449679d7c
-MD5sum: 2ca04d98007c3663c77ae508ca821859
+SHA256: 312c949a9cd183752e97b604b30e045b842d4f6501c6cd59545fa9f293395dc9
+SHA1: 34e1b1269adc952b4e0eb319ad9ca3eb3fb470f3
+MD5sum: 631ed0bbe909005ffba8277eecd398ab
 Description: Windows 2000-style graphical Update Manager for KaguraLinux
  Displays pending KaguraLinux and Debian system updates in a classic GTK 3
  dialog and runs unattended full-upgrade via pkexec with a one-shot checker.
 
 Package: kagura-welcome
-Version: 1.1.3
+Version: 1.1.4
 Architecture: all
 Depends: python3, python3-gi, gir1.2-gtk-3.0, kagura-about
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: optional
 Section: utils
-Filename: pool/main/k/kagura-welcome/kagura-welcome_1.1.3_all.deb
-Size: 6552
-SHA256: a970f3aef44801046aa305b46bedb68c8143fe94c35af108d8532830cae0d415
-SHA1: bba3db8ab5910c5e999eff9bc8b79514288a416d
-MD5sum: a6cb500455b6f9efbe7412b0772ffdd3
+Filename: pool/main/k/kagura-welcome/kagura-welcome_1.1.4_all.deb
+Size: 6544
+SHA256: 9757a6682634479d064308f67f671467cf3d1e8d6ad01e38c91e4dedc357d055
+SHA1: 6334fcdfebf3b4b847841cd60756f9ba8fb6f547
+MD5sum: 18d189bb34505805bc3faa9f922794b8
 Description: Getting started and personalization wizard for KaguraLinux
  Pardus-style onboarding wizard in a 90s Windows aesthetic with system tour,
  desktop personalization shortcuts, Synaptic launcher, and support links.
 
 Package: kaguralinux-base
-Version: 1.1.3
+Version: 1.1.4
 Architecture: all
 Depends: kaguralinux-keyring, plymouth, plymouth-themes, kagura-updater, kagura-control, kagura-sounds, xfce4-whiskermenu-plugin
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: required
 Section: admin
-Filename: pool/main/k/kaguralinux-base/kaguralinux-base_1.1.3_all.deb
-Size: 1556952
-SHA256: 95906433596008e086d1d592d9d251f1588a66c39e58ef36aa4fe89c4c4dad5a
-SHA1: a60e956c7408463e97407225f83ebdf22b0d836f
-MD5sum: 18217c4dadc524dae251937e21eb3e23
+Filename: pool/main/k/kaguralinux-base/kaguralinux-base_1.1.4_all.deb
+Size: 1566100
+SHA256: 7449fd7fe5ef53907838ac6c72eb3dddd502a91c0f06c264302dc6c0145829d3
+SHA1: 020e69d23fa37d11fd3f7f26abbd0c47b2b92178
+MD5sum: 3128f68fc3ff66ef4a212dad6a4b867b
 Description: KaguraLinux base identity, release metadata, and APT branding hooks
  Installs KaguraLinux OS identity templates, GRUB distributor settings,
  and DPkg::Post-Invoke hooks to preserve branding across base-files upgrades.
@@ -102,9 +102,9 @@ Priority: important
 Section: misc
 Filename: pool/main/k/kaguralinux-keyring/kaguralinux-keyring_1.0.0_all.deb
 Size: 1772
-SHA256: 8ffe4fbf7a7cc4c8b5eba182b475350a251fd568a70d9aa9aa4ef1d9491a0cad
-SHA1: 420fb3b5a4e32d97e785fd851b64226559db7db9
-MD5sum: 5271a824aa409039528155c00e061bd4
+SHA256: 02661bf289844ddadb18074c292242abe80cc2bfbe5c13400ff2679a66dbc813
+SHA1: 94f84fa438174b6ee442f360c86009983d972fea
+MD5sum: 858a3f3df87c4a5ae1aac295c8800043
 Description: Official APT repository keyring and source list for KaguraLinux
  Contains the GPG archive signing key and APT deb822 source configuration
  for the official KaguraLinux package repository.
