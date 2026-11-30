@@ -7,9 +7,9 @@ Priority: optional
 Section: utils
 Filename: pool/main/k/kagura-about/kagura-about_1.2.2_all.deb
 Size: 4364
-SHA256: 20fd317162341f01008a7775061c975f046d48466e92e23d6b5fd473f03e30fc
-SHA1: 0497c45bd66f60028a16919373c093c8887ff330
-MD5sum: b006839c40d1148f632ac14f5d907273
+SHA256: c469c06d1524e28429b9f525c238bac90c5f5a650dd17a21b6a95163316b2e5d
+SHA1: 0d03bbab0b73f1e4dce5698698c61046a318e9bc
+MD5sum: 5505cddaa48f45af29307a963bfe9897
 Description: KaguAbout — Windows 2000-style System Properties dialog for KaguraLinux
  Displays OS identity, CPU, memory, zram, hardware, and network details
  using GTK 3 with native Chicago95 theme integration.
@@ -23,25 +23,25 @@ Priority: optional
 Section: games
 Filename: pool/main/k/kagura-classic-apps/kagura-classic-apps_1.2.2_all.deb
 Size: 10152
-SHA256: c7fbec7580a6bad22eafd246f5dc692aef37d63ff380df1fd4fe7a243111bb8f
-SHA1: c3ce201a5069a2c643dc27e7f1061ff79278dc1d
-MD5sum: 47d6ee9e212ff6034a9cff81cfecd855
+SHA256: cb4089fa11071d7ce9a38c35c11d8e68eaa397fd8651eeee9f83372e0911e2e9
+SHA1: f653f0a6ef11cfd359b52c32f13409cddf4c283e
+MD5sum: a4dce2335d4e2db5c1803bab50796a10
 Description: Classic Windows 95-style mini apps for KaguraLinux
  Includes KaguMines (classic Minesweeper) and KaguPaint (classic raster
  paint editor), built natively with Python 3, GTK 3, and Cairo.
 
 Package: kagura-control
-Version: 1.3.0
+Version: 1.3.1
 Architecture: all
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, kagura-about, kagura-updater, kagura-sounds, x11-xserver-utils
 Maintainer: Hamza Baybars Boyraz <Hazeyn0644@users.noreply.github.com>
 Priority: optional
 Section: utils
-Filename: pool/main/k/kagura-control/kagura-control_1.3.0_all.deb
-Size: 34488
-SHA256: 29487a28cb25f147584a8f7b8dc3ff49547c87aac3448ba3bb5f30eb81596e83
-SHA1: 1dea46557614b8ed94f39f75a1fed58fbbf0c604
-MD5sum: 0a7d8304f501a47431156c49e1129fd5
+Filename: pool/main/k/kagura-control/kagura-control_1.3.1_all.deb
+Size: 34592
+SHA256: f3d673d3a91399cfe3af864ac75f4370821a9eb9aed8d787008281b5665077cc
+SHA1: 1bb47b202e1cdcd02e0de3be4cfc16e05cee3319
+MD5sum: 99e86ae1b8a08b17caa715b9e08b00a8
 Description: KaguCenter 1.3 — Unified Win98 Control Panel, Gradient Engine, KaguReg & KaguExit
  Centralizes all desktop, Display Properties (Win98 gradient titlebars & 16
  color schemes), Users & Passwords, hardware, power, and registry settings for
@@ -56,9 +56,9 @@ Priority: optional
 Section: metapackages
 Filename: pool/main/k/kagura-profile-lite/kagura-profile-lite_1.2.1_all.deb
 Size: 968
-SHA256: 6170e97abd77ecd17506afdd705695f5726de1423b2d0fa97fefdeb9a4330796
-SHA1: 364e616d77896154514485f0d2fceca915936110
-MD5sum: 5dd993e3c02ef7d82a8a4fce69d92803
+SHA256: 60b56ad4c73691019d9eb6765311d8c00044140b7bfb4e94ad68c131f115583d
+SHA1: e08dfdf48422a988980e7ce367ed3fc93c1b6a16
+MD5sum: 0fd1b2813c7f915d13e9e554c19f8daa
 Description: KaguraLinux Performance (Lite) desktop profile metapackage
  Minimal 90s Windows & Y2K desktop profile tuned for Core 2 Duo and 2 GB RAM
  systems with zram, earlyoom, and non-composited Xfce defaults.
@@ -72,9 +72,9 @@ Priority: optional
 Section: metapackages
 Filename: pool/main/k/kagura-profile-modern/kagura-profile-modern_1.2.1_all.deb
 Size: 1460
-SHA256: deefc2461958dfc1c8979df4a3cf324b58064ecf6cde15568597a47b24782180
-SHA1: a1c4358d100bff68697d1f60c36c21dd77b3e331
-MD5sum: 3497bc3282cfb9fc10fe7cd754dbee06
+SHA256: 898212996ce649833b00ae9bed01b1bc58e64dd741d00f38f9368427ae2f3ad7
+SHA1: 19667c5171b9eafdbcca9acf380c68153b1a82f7
+MD5sum: 701d6cb6ac6d5111bf8a7ea69d2192b2
 Description: KaguraLinux Modern desktop profile metapackage
  Full-featured workstation profile with smooth Xfce compositing, LibreOffice,
  VLC, GIMP, and Flathub support for systems with 4+ GB RAM.
@@ -88,9 +88,9 @@ Priority: optional
 Section: metapackages
 Filename: pool/main/k/kagura-profile-standard/kagura-profile-standard_1.2.1_all.deb
 Size: 980
-SHA256: 515d537e9e5ebfe5982cea8c1f2aec2501188c21e282cdf5b54dcb1c11a33009
-SHA1: 7232259b9cf64c5b622f51998dd277eab1222a83
-MD5sum: 6828f00b8fc041fa79f75a04361ab01f
+SHA256: 81ec3f001b7f3a08c4a12883b3d819881ec5a3e403d65da1e05a426f2ec583d8
+SHA1: e88d24c6b3516d3083683165e9a9f7430cf878f9
+MD5sum: 78f9ac68da6cec088ff4f906e5461824
 Description: KaguraLinux Standard desktop profile metapackage
  Recommended KaguraLinux desktop with full retro sound chimes, Winamp-skinned
  Audacious, curated Kagura Store, KaguraMines/KaguraPaint, and daily utilities.
@@ -104,9 +104,9 @@ Priority: optional
 Section: sound
 Filename: pool/main/k/kagura-sounds/kagura-sounds_1.2.1_all.deb
 Size: 284300
-SHA256: 31d14dd6652bc2d9c11bec4185fcd93585b9be6550118dacd20466b8927a605b
-SHA1: 9235005d197736da6f94e062e78356240d84cc1b
-MD5sum: 2e1ff65fcecf64b408b852d747e928f2
+SHA256: 7c313f5edc8b85b0677edf827ffce7b0f577e44558565cdc09c76ac9fdfa0d7b
+SHA1: 658706a84e9ab64b8b883bbfb9ff44d4e8cce0db
+MD5sum: 870825f8aeb6f8eb1e64025ac7b5382e
 Description: Royalty-free 90s retro system sound pack for KaguraLinux
  Provides nostalgic synth startup, shutdown, notification, and alert sounds
  with a lightweight toggleable playback helper.
@@ -120,9 +120,9 @@ Priority: optional
 Section: admin
 Filename: pool/main/k/kagura-store/kagura-store_1.2.4_all.deb
 Size: 15552
-SHA256: e3aa270bcfca6a81d379f38bf6a6a815492f0b3a1b828e342855b1c51737c18a
-SHA1: 83011766333f018e027a3a14c3758d53be8fe634
-MD5sum: d2cc2aab8856ac9b3dabc01d4609b0a5
+SHA256: 89327bf7a6530610cf41a7a9f081cc254626cf43e6e7c9c9eed0d8a73e11b4f7
+SHA1: df2019daa37a43daa533a0284d486e01625f7cf9
+MD5sum: 365e7ddd738e518c086e6bc3928e8a24
 Description: KaguStore — 90s Windows-style curated Software Center for KaguraLinux
  Provides a lightweight GTK 3 package storefront organized by category with
  one-click APT installation/removal, Flatpak + Flathub setup, and Synaptic integration.
@@ -136,9 +136,9 @@ Priority: optional
 Section: admin
 Filename: pool/main/k/kagura-updater/kagura-updater_1.2.3_all.deb
 Size: 6316
-SHA256: 2d8e3af8f86420939d9d4cd0b28e46d7c35009f101564f7d5ca266cbdc63da15
-SHA1: f86ed13488b091a90f06738acf70d990aefbd038
-MD5sum: bed69e7f94e459bcbd146cc33b533d9c
+SHA256: dad5ebf7268ccd60792bb7b3fbb0e2d7aebf0a55f225312bc27a047f08fe97c8
+SHA1: ff09709cde11904bc5a97a7e1ade1178572df9d3
+MD5sum: a7b3f8304918bf97034b70128c101a4d
 Description: KagUpdater — Windows 2000-style graphical Update Manager for KaguraLinux
  Displays pending KaguraLinux and Debian system updates in a classic GTK 3
  dialog and runs unattended full-upgrade via pkexec with a one-shot checker.
@@ -152,9 +152,9 @@ Priority: optional
 Section: utils
 Filename: pool/main/k/kagura-welcome/kagura-welcome_1.2.2_all.deb
 Size: 6960
-SHA256: d6d280ca2e435f002d284bfb8cd4f87a05b697e72ba5a1ecfa9ec58d281d7b0a
-SHA1: aabd81b444cf3c3f39b18127ab284b04f8820f02
-MD5sum: 1d422476254a5bb53c5ff7a7d88c7512
+SHA256: 3b806d18256447d50ec286f5ed2d732af7aa7b13855cedaa0dc12dc19a584856
+SHA1: 05f9247c6a3b4727dc25b345b0ec6b5cc593e7fb
+MD5sum: c9b0d135a2fb69baab6f3db9f7116b5e
 Description: KaguWelcome — Getting started and personalization wizard for KaguraLinux
  Pardus-style onboarding wizard in a 90s Windows aesthetic with system tour,
  desktop personalization shortcuts, Synaptic launcher, and support links.
@@ -168,9 +168,9 @@ Priority: required
 Section: admin
 Filename: pool/main/k/kaguralinux-base/kaguralinux-base_1.2.1_all.deb
 Size: 1587816
-SHA256: 5ff79e2a6f05e71824b401cf15791df65f203996ecb0d53329aa8ec10175c4e5
-SHA1: e219caf9143dd23f0734ff0e7a465d73ba34d579
-MD5sum: 3f9995383e09aa889c6bfd2056a7f5f9
+SHA256: 8a56f593d4cac544d87c5c62c57e0a504cd9b05425ac9eb5210ba827e20a0a33
+SHA1: 3ea52d64d664f3c8b9264da17863447cdecd89a9
+MD5sum: 511d1d9582da9c77f59b800cdebef741
 Description: KaguraLinux base identity, release metadata, and APT branding hooks
  Installs KaguraLinux OS identity templates, GRUB distributor settings,
  and DPkg::Post-Invoke hooks to preserve branding across base-files upgrades.
@@ -183,9 +183,9 @@ Priority: important
 Section: misc
 Filename: pool/main/k/kaguralinux-keyring/kaguralinux-keyring_1.0.0_all.deb
 Size: 1772
-SHA256: da7f2b15c47b64d91f399df04bc0a7ae2fcc39f242e8ec11d388a7ae8abbb8bf
-SHA1: 0e17934166e319ef585098512f05f48e0be978a6
-MD5sum: 24f82f843a35dff54b073b48fc8aee58
+SHA256: bc0752428efa739c87fdb9eeeea11734ffd49ae77e26071cb194da617ebe1fca
+SHA1: 5cf4b63cac914b95935c734d9cbac07910f6f3dc
+MD5sum: 2c54304f4f3062f682526f8e24a85489
 Description: Official APT repository keyring and source list for KaguraLinux
  Contains the GPG archive signing key and APT deb822 source configuration
  for the official KaguraLinux package repository.
