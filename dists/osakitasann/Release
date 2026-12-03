@@ -3,28 +3,28 @@ Label: KaguraLinux Official Repository
 Suite: stable
 Codename: osakitasann
 Version: 1.1
-Date: Wed, 02 Dec 2026 16:46:43 UTC
+Date: Thu, 03 Dec 2026 09:42:57 UTC
 Architectures: amd64 i386
 Components: main
 Description: Official APT repository for KaguraLinux by Hamza Baybars Boyraz (Hazeyn0644)
 MD5Sum:
- ea138caa54698fe169f7593813a1de2d 12634 main/binary-amd64/Packages
- 44d7e8a046148d6f5cb8aa637417a6d8 4739 main/binary-amd64/Packages.gz
+ 131e45524f20191a6268d2596ef08ea1 12766 main/binary-amd64/Packages
+ dbadff14be2b5857247401eb2ac15dae 4792 main/binary-amd64/Packages.gz
  56461713642c1b3ea190de470ef89b55 214 main/binary-amd64/Release
- ea138caa54698fe169f7593813a1de2d 12634 main/binary-i386/Packages
- 44d7e8a046148d6f5cb8aa637417a6d8 4739 main/binary-i386/Packages.gz
+ 131e45524f20191a6268d2596ef08ea1 12766 main/binary-i386/Packages
+ dbadff14be2b5857247401eb2ac15dae 4792 main/binary-i386/Packages.gz
  bab9cb8bd1e9ec908fe021a249df39db 213 main/binary-i386/Release
 SHA1:
- a0ef23b378cd0b3c6e6ad037c3ec709668f90f74 12634 main/binary-amd64/Packages
- 51777b8a9de37c4babe8303088ce2ba01a1d7df6 4739 main/binary-amd64/Packages.gz
+ d5a0538c1f055aa6651ac0e8e396bc8dbd1e6cc6 12766 main/binary-amd64/Packages
+ 12abee4309db9e2635bae86cb496094c62821688 4792 main/binary-amd64/Packages.gz
  6b941caafd7e5c060a4774ab8c3345d99f5357c4 214 main/binary-amd64/Release
- a0ef23b378cd0b3c6e6ad037c3ec709668f90f74 12634 main/binary-i386/Packages
- 51777b8a9de37c4babe8303088ce2ba01a1d7df6 4739 main/binary-i386/Packages.gz
+ d5a0538c1f055aa6651ac0e8e396bc8dbd1e6cc6 12766 main/binary-i386/Packages
+ 12abee4309db9e2635bae86cb496094c62821688 4792 main/binary-i386/Packages.gz
  2f738d0cc75e3b5ee74e98850338595acf529b22 213 main/binary-i386/Release
 SHA256:
- 5b6dfef0d337e291b458dcaea2e8351a489be324f805a92d8573b2f4f75f574b 12634 main/binary-amd64/Packages
- 6658095fe7bd83349a3f5503733e486c7c6e2c95ad3be07e18ac5db4a0904d07 4739 main/binary-amd64/Packages.gz
+ f10a6480b2a8705f17f468bd1bf35d8c357b6be19f2653a2222eb004880fea1f 12766 main/binary-amd64/Packages
+ bcf300564a05c3d00a0c276e0e8b3bf165ffb706c620519a81a8c8c8f56a399b 4792 main/binary-amd64/Packages.gz
  1da756df8e736c08cad7659a411f972477c182744ded5c7d4b730f08758c4cac 214 main/binary-amd64/Release
- 5b6dfef0d337e291b458dcaea2e8351a489be324f805a92d8573b2f4f75f574b 12634 main/binary-i386/Packages
- 6658095fe7bd83349a3f5503733e486c7c6e2c95ad3be07e18ac5db4a0904d07 4739 main/binary-i386/Packages.gz
+ f10a6480b2a8705f17f468bd1bf35d8c357b6be19f2653a2222eb004880fea1f 12766 main/binary-i386/Packages
+ bcf300564a05c3d00a0c276e0e8b3bf165ffb706c620519a81a8c8c8f56a399b 4792 main/binary-i386/Packages.gz
  a01f29f5621224da592928fc7656e2852d4e4e0d986a8c19f8294f66f13905c6 213 main/binary-i386/Release
